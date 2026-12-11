@@ -6,6 +6,7 @@
 
 | Date | Version  | Comment |
 |:----:|:-------:|:-------|
+| Dec 2026 | 6.1.0 | Corrected the incidence angle conversion for Cloud Optimized GeoTIFF products: `iceye:incidence_angle_coeffs` is a polynomial in the zero-based range pixel index, not in the ground range distance in metres. The ground range formula applies to legacy products only. Stated the argument, units and coefficient order of `iceye:incidence_angle_coeffs` and `iceye:ground_to_slant_coeff` in the Metadata Reference. |
 | 24th Sep 2026 | 6.0.8 | Renamed RGIQE to SAR Information Density (SID). Imaging-mode NESZ, SID and RNIIRS are now scene-centre ranges (best–worst producer and performant incidence), not a single figure. In-scene NESZ is not specified. SID scores the radar collection; the look term is not inside the Shannon-Hartley SNR. Added Generation 4 to Table 1-1. Added information on files included with each data product. Added information on shadows-down data orientation. |
 | 21st May 2026 | 6.0.7   | Addition of 1-hour delivery time option to the service levels. 
 | 5th Feb 2026 | 6.0.6   | Availability of Cloud Optimized GeoTIFF CSI and VID products. Scan Wide imaging mode reliability updated to 90%. Updated product file sizes and dynamic range bit depth from legacy to Cloud Optimized GeoTIFF format values. 
